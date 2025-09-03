@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Contagem0_20_DO"/>
+        <attribute name="authors" value="arley.saugusto"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-03 04:21:21 "/>
+        <attribute name="created" value="YXJsZXkuc2F1Z3VzdG87U0FOMDcxNzQ2MVcxMS0xOzIwMjUtMDktMDE7IjA0OjM4OjA2ICI7MzU0MA=="/>
+        <attribute name="edited" value="YXJsZXkuc2F1Z3VzdG87U0FOMDcxNzQ2MVcxMS0xOzIwMjUtMDktMDE7IjA0OjQzOjQ1ICI7MTszNjQ3"/>
+        <attribute name="edited" value="bGl2aWEuZ3JvcHBvO1NBTjA2NzQzOTRXMTEtMTsyMDI1LTA5LTAzOyIwNDoyMToyMSAiOzE7MzQxMA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="num, i, resultado" type="Integer" array="False" size=""/>
+            <declare name="oper" type="String" array="False" size=""/>
+            <output expression="&quot;Insira um n&#250;mero&quot;" newline="True"/>
+            <input variable="num"/>
+            <output expression="&quot;Adi&#231;&#227;o ou Subtra&#231;&#227;o?&quot;" newline="True"/>
+            <input variable="oper"/>
+            <for variable="i" start="1" end="10" direction="inc" step="1">
+                <if expression="oper = &quot;Adi&#231;&#227;o&quot;">
+                    <then>
+                        <assign variable="resultado" expression="num + i"/>
+                        <output expression="num &amp; &quot;+&quot; &amp;i&amp; &quot;=&quot; &amp; resultado" newline="True"/>
+                    </then>
+                    <else>
+                        <assign variable="resultado" expression="num - i"/>
+                        <output expression="num &amp; &quot;-&quot; &amp;i&amp; &quot;=&quot; &amp; resultado" newline="True"/>
+                    </else>
+                </if>
+            </for>
+        </body>
+    </function>
+</flowgorithm>
